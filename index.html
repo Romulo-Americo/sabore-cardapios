@@ -1,24 +1,29 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Saborê — Cardápio digital que transforma pedidos em experiências</title>
-  <meta name="description" content="Crie um cardápio online bonito, rápido e otimizado para vender mais. Sem taxas por pedido, atualização em tempo real e QR Code ilimitado para seu restaurante.">
-  <meta name="keywords" content="cardápio digital, cardápio online, restaurante, QR Code, pedidos online, menu digital, delivery">
+  <meta name="description"
+    content="Crie um cardápio online bonito, rápido e otimizado para vender mais. Sem taxas por pedido, atualização em tempo real e QR Code ilimitado para seu restaurante.">
+  <meta name="keywords"
+    content="cardápio digital, cardápio online, restaurante, QR Code, pedidos online, menu digital, delivery">
   <meta name="theme-color" content="#E4572E">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://sabore.com.br/">
 
   <!-- Favicon -->
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E4572E'/%3E%3Cpath d='M9 7v7a3 3 0 0 0 6 0V7M12 7v18M20 7c-1.6 2-2.5 4.5-2.5 8H21c0-3.5-.9-6-2.5-8M21 15v10' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
+  <link rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E4572E'/%3E%3Cpath d='M9 7v7a3 3 0 0 0 6 0V7M12 7v18M20 7c-1.6 2-2.5 4.5-2.5 8H21c0-3.5-.9-6-2.5-8M21 15v10' stroke='%23fff' stroke-width='1.6' stroke-linecap='round' fill='none'/%3E%3C/svg%3E">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:site_name" content="Saborê">
   <meta property="og:title" content="Saborê — Cardápio digital que vende mais">
-  <meta property="og:description" content="Cardápio online bonito, rápido e sem taxas por pedido. Crie o seu em minutos.">
+  <meta property="og:description"
+    content="Cardápio online bonito, rápido e sem taxas por pedido. Crie o seu em minutos.">
   <meta property="og:image" content="https://images.unsplash.com/photo-1552566626-52f8b828add9?w=1200&h=630&fit=crop">
 
   <!-- Twitter -->
@@ -29,7 +34,9 @@
   <!-- Fontes -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,800&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind CSS (CDN) + tema do projeto -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -56,6 +63,7 @@
   }
   </script>
 </head>
+
 <body class="antialiased overflow-x-hidden">
 
   <!-- Navbar -->
@@ -63,11 +71,13 @@
     <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8">
       <a href="#inicio" class="flex items-center gap-2.5" aria-label="Saborê — início">
         <span class="grid h-10 w-10 place-items-center rounded-2xl bg-brand-500 text-white shadow-card">
-          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 2-3 5-3 9h4c0-4-1-7-3-9M18 12v9"/>
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 2-3 5-3 9h4c0-4-1-7-3-9M18 12v9" />
           </svg>
         </span>
-        <span class="font-display text-2xl font-bold tracking-tight text-ink">saborê<span class="text-brand-500">.</span></span>
+        <span class="font-display text-2xl font-bold tracking-tight text-ink">saborê<span
+            class="text-brand-500">.</span></span>
       </a>
 
       <nav class="hidden items-center gap-8 text-sm font-medium text-ink/70 md:flex" aria-label="Navegação principal">
@@ -79,11 +89,18 @@
 
       <div class="hidden items-center gap-3 md:flex">
         <a href="#login" class="text-sm font-semibold text-ink/70 transition hover:text-brand-500">Entrar</a>
-        <a href="#cta" class="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-brand-500">Criar cardápio grátis</a>
+        <a href="#cta"
+          class="rounded-full bg-ink px-5 py-2.5 text-sm font-semibold text-white shadow-soft transition hover:-translate-y-0.5 hover:bg-brand-500">Criar
+          cardápio grátis</a>
       </div>
 
-      <button id="menuBtn" class="grid h-11 w-11 place-items-center rounded-xl border border-ink/10 bg-white/80 text-ink md:hidden" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
-        <svg id="menuIcon" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <button id="menuBtn"
+        class="grid h-11 w-11 place-items-center rounded-xl border border-ink/10 bg-white/80 text-ink md:hidden"
+        aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu">
+        <svg id="menuIcon" viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" />
+        </svg>
       </button>
     </div>
 
@@ -94,20 +111,23 @@
         <a class="rounded-xl px-4 py-3 hover:bg-brand-50 hover:text-brand-600" href="#como-funciona">Como funciona</a>
         <a class="rounded-xl px-4 py-3 hover:bg-brand-50 hover:text-brand-600" href="#planos">Planos</a>
         <a class="rounded-xl px-4 py-3 hover:bg-brand-50 hover:text-brand-600" href="#depoimentos">Depoimentos</a>
-        <a class="mt-2 rounded-xl bg-brand-500 px-4 py-3 text-center font-semibold text-white" href="#cta">Criar cardápio grátis</a>
+        <a class="mt-2 rounded-xl bg-brand-500 px-4 py-3 text-center font-semibold text-white" href="#cta">Criar
+          cardápio grátis</a>
       </nav>
     </div>
   </header>
 
   <main>
     <!-- Hero -->
-    <section id="inicio" class="grain relative overflow-hidden bg-gradient-to-b from-brand-50 via-cream to-cream pt-32 pb-20 lg:pt-44 lg:pb-28">
+    <section id="inicio"
+      class="grain relative overflow-hidden bg-gradient-to-b from-brand-50 via-cream to-cream pt-32 pb-20 lg:pt-44 lg:pb-28">
       <div class="pointer-events-none absolute -left-40 top-10 h-96 w-96 rounded-full bg-brand-200/40 blur-3xl"></div>
       <div class="pointer-events-none absolute -right-32 top-40 h-96 w-96 rounded-full bg-sage/10 blur-3xl"></div>
 
       <div class="relative mx-auto grid max-w-7xl items-center gap-14 px-5 lg:grid-cols-[1.05fr_.95fr] lg:px-8">
         <div class="reveal">
-          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-brand-600">
+          <div
+            class="mb-6 inline-flex items-center gap-2 rounded-full border border-brand-200 bg-white/70 px-4 py-2 text-xs font-semibold uppercase tracking-widest text-brand-600">
             <span class="relative flex h-2 w-2">
               <span class="absolute inline-flex h-full w-full animate-ping rounded-full bg-brand-400 opacity-75"></span>
               <span class="relative inline-flex h-2 w-2 rounded-full bg-brand-500"></span>
@@ -119,30 +139,51 @@
             Seu cardápio<br>
             <span class="relative inline-block text-brand-500">
               na palma
-              <svg class="absolute -bottom-2 left-0 w-full text-brand-300" viewBox="0 0 300 12" fill="none" preserveAspectRatio="none" aria-hidden="true"><path d="M2 9C80 2 220 2 298 9" stroke="currentColor" stroke-width="5" stroke-linecap="round"/></svg>
+              <svg class="absolute -bottom-2 left-0 w-full text-brand-300" viewBox="0 0 300 12" fill="none"
+                preserveAspectRatio="none" aria-hidden="true">
+                <path d="M2 9C80 2 220 2 298 9" stroke="currentColor" stroke-width="5" stroke-linecap="round" />
+              </svg>
             </span>
             da mão.
           </h1>
 
           <p class="mt-8 max-w-xl text-lg leading-relaxed text-ink/65">
-            Crie um menu digital deslumbrante, compartilhe por QR Code e receba pedidos direto no WhatsApp. Sem taxas, sem complicação e sem esperar por um designer.
+            Crie um menu digital deslumbrante, compartilhe por QR Code e receba pedidos direto no WhatsApp. Sem taxas,
+            sem complicação e sem esperar por um designer.
           </p>
 
           <div class="mt-9 flex flex-col gap-3 sm:flex-row">
-            <a href="#cta" class="group inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-7 py-4 text-base font-semibold text-white shadow-card transition hover:-translate-y-0.5 hover:bg-brand-600">
+            <a href="#cta"
+              class="group inline-flex items-center justify-center gap-2 rounded-full bg-brand-500 px-7 py-4 text-base font-semibold text-white shadow-card transition hover:-translate-y-0.5 hover:bg-brand-600">
               Criar meu cardápio grátis
-              <svg viewBox="0 0 24 24" class="h-5 w-5 transition group-hover:translate-x-1" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              <svg viewBox="0 0 24 24" class="h-5 w-5 transition group-hover:translate-x-1" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" />
+              </svg>
             </a>
-            <a href="#demo" class="inline-flex items-center justify-center gap-2 rounded-full border border-ink/10 bg-white px-7 py-4 text-base font-semibold text-ink shadow-soft transition hover:-translate-y-0.5">
-              <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand-500" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            <a href="#demo"
+              class="inline-flex items-center justify-center gap-2 rounded-full border border-ink/10 bg-white px-7 py-4 text-base font-semibold text-ink shadow-soft transition hover:-translate-y-0.5">
+              <svg viewBox="0 0 24 24" class="h-5 w-5 text-brand-500" fill="currentColor" aria-hidden="true">
+                <path d="M8 5v14l11-7z" />
+              </svg>
               Ver demonstração
             </a>
           </div>
 
           <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-ink/55">
-            <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" class="h-5 w-5 text-sage" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>Grátis para começar</span>
-            <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" class="h-5 w-5 text-sage" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>Sem cartão de crédito</span>
-            <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" class="h-5 w-5 text-sage" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round"/></svg>Pronto em 5 minutos</span>
+            <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" class="h-5 w-5 text-sage" fill="none"
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>Grátis para começar</span>
+            <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" class="h-5 w-5 text-sage" fill="none"
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>Sem cartão de crédito</span>
+            <span class="flex items-center gap-2"><svg viewBox="0 0 24 24" class="h-5 w-5 text-sage" fill="none"
+                stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="m5 12 5 5L20 7" stroke-linecap="round" stroke-linejoin="round" />
+              </svg>Pronto em 5 minutos</span>
           </div>
         </div>
 
@@ -152,7 +193,8 @@
           <div class="float-slow overflow-hidden rounded-[2.5rem] border-[10px] border-ink bg-white shadow-soft">
             <div class="flex items-center justify-between bg-cream px-5 py-3 text-[10px] font-semibold text-ink/50">
               <span>9:41</span>
-              <div class="flex gap-1" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-ink/30"></span><span class="h-2 w-2 rounded-full bg-ink/30"></span><span class="h-2 w-2 rounded-full bg-sage"></span></div>
+              <div class="flex gap-1" aria-hidden="true"><span class="h-2 w-2 rounded-full bg-ink/30"></span><span
+                  class="h-2 w-2 rounded-full bg-ink/30"></span><span class="h-2 w-2 rounded-full bg-sage"></span></div>
             </div>
             <div class="bg-white px-5 pb-6 pt-3">
               <div class="flex items-center justify-between">
@@ -161,53 +203,79 @@
                   <p class="mt-1 text-[11px] text-ink/50">Cozinha afetiva · Desde 2012</p>
                 </div>
                 <div class="grid h-10 w-10 place-items-center rounded-xl bg-brand-500 text-white" aria-hidden="true">
-                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+                  <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1" />
+                    <rect x="14" y="3" width="7" height="7" rx="1" />
+                    <rect x="3" y="14" width="7" height="7" rx="1" />
+                    <rect x="14" y="14" width="7" height="7" rx="1" />
+                  </svg>
                 </div>
               </div>
 
-              <div class="mt-4 flex gap-2 overflow-x-auto pb-1 phone-scroll" role="tablist" aria-label="Categorias do cardápio">
-                <button class="cat-btn shrink-0 rounded-full bg-brand-500 px-3.5 py-1.5 text-[11px] font-semibold text-white" data-cat="todos" role="tab" aria-selected="true">Todos</button>
-                <button class="cat-btn shrink-0 rounded-full bg-brand-50 px-3.5 py-1.5 text-[11px] font-semibold text-ink/60" data-cat="principais" role="tab" aria-selected="false">Principais</button>
-                <button class="cat-btn shrink-0 rounded-full bg-brand-50 px-3.5 py-1.5 text-[11px] font-semibold text-ink/60" data-cat="sobremesas" role="tab" aria-selected="false">Sobremesas</button>
-                <button class="cat-btn shrink-0 rounded-full bg-brand-50 px-3.5 py-1.5 text-[11px] font-semibold text-ink/60" data-cat="bebidas" role="tab" aria-selected="false">Bebidas</button>
+              <div class="mt-4 flex gap-2 overflow-x-auto pb-1 phone-scroll" role="tablist"
+                aria-label="Categorias do cardápio">
+                <button
+                  class="cat-btn shrink-0 rounded-full bg-brand-500 px-3.5 py-1.5 text-[11px] font-semibold text-white"
+                  data-cat="todos" role="tab" aria-selected="true">Todos</button>
+                <button
+                  class="cat-btn shrink-0 rounded-full bg-brand-50 px-3.5 py-1.5 text-[11px] font-semibold text-ink/60"
+                  data-cat="principais" role="tab" aria-selected="false">Principais</button>
+                <button
+                  class="cat-btn shrink-0 rounded-full bg-brand-50 px-3.5 py-1.5 text-[11px] font-semibold text-ink/60"
+                  data-cat="sobremesas" role="tab" aria-selected="false">Sobremesas</button>
+                <button
+                  class="cat-btn shrink-0 rounded-full bg-brand-50 px-3.5 py-1.5 text-[11px] font-semibold text-ink/60"
+                  data-cat="bebidas" role="tab" aria-selected="false">Bebidas</button>
               </div>
 
               <div id="menuItems" class="mt-4 space-y-3">
                 <article class="menu-item flex items-center gap-3" data-cat="principais">
-                  <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=160&h=160&fit=crop" alt="Frango grelhado com legumes" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
+                  <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=160&h=160&fit=crop"
+                    alt="Frango grelhado com legumes" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
                   <div class="min-w-0 flex-1">
                     <p class="truncate text-sm font-semibold text-ink">Frango da Vovó</p>
                     <p class="truncate text-[11px] text-ink/50">Grelhado, arroz e farofa</p>
                     <p class="mt-1 text-sm font-bold text-brand-500">R$ 42,00</p>
                   </div>
-                  <button class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white" aria-label="Adicionar Frango da Vovó" type="button">+</button>
+                  <button
+                    class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white"
+                    aria-label="Adicionar Frango da Vovó" type="button">+</button>
                 </article>
                 <article class="menu-item flex items-center gap-3" data-cat="principais">
-                  <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=160&h=160&fit=crop" alt="Massa fresca com molho" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
+                  <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?w=160&h=160&fit=crop"
+                    alt="Massa fresca com molho" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
                   <div class="min-w-0 flex-1">
                     <p class="truncate text-sm font-semibold text-ink">Pasta ao Sugo</p>
                     <p class="truncate text-[11px] text-ink/50">Molho de tomate e manjericão</p>
                     <p class="mt-1 text-sm font-bold text-brand-500">R$ 38,00</p>
                   </div>
-                  <button class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white" aria-label="Adicionar Pasta ao Sugo" type="button">+</button>
+                  <button
+                    class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white"
+                    aria-label="Adicionar Pasta ao Sugo" type="button">+</button>
                 </article>
                 <article class="menu-item hidden items-center gap-3" data-cat="sobremesas">
-                  <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=160&h=160&fit=crop" alt="Pudim de leite" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
+                  <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=160&h=160&fit=crop"
+                    alt="Pudim de leite" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
                   <div class="min-w-0 flex-1">
                     <p class="truncate text-sm font-semibold text-ink">Pudim da Casa</p>
                     <p class="truncate text-[11px] text-ink/50">Leite condensado e caramelo</p>
                     <p class="mt-1 text-sm font-bold text-brand-500">R$ 18,00</p>
                   </div>
-                  <button class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white" aria-label="Adicionar Pudim da Casa" type="button">+</button>
+                  <button
+                    class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white"
+                    aria-label="Adicionar Pudim da Casa" type="button">+</button>
                 </article>
                 <article class="menu-item hidden items-center gap-3" data-cat="bebidas">
-                  <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=160&h=160&fit=crop" alt="Limonada suíça" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
+                  <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?w=160&h=160&fit=crop"
+                    alt="Limonada suíça" class="h-16 w-16 rounded-2xl object-cover" loading="lazy">
                   <div class="min-w-0 flex-1">
                     <p class="truncate text-sm font-semibold text-ink">Limonada Suíça</p>
                     <p class="truncate text-[11px] text-ink/50">500ml · gelada</p>
                     <p class="mt-1 text-sm font-bold text-brand-500">R$ 12,00</p>
                   </div>
-                  <button class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white" aria-label="Adicionar Limonada Suíça" type="button">+</button>
+                  <button
+                    class="add-btn grid h-8 w-8 place-items-center rounded-full bg-brand-50 text-brand-500 transition hover:bg-brand-500 hover:text-white"
+                    aria-label="Adicionar Limonada Suíça" type="button">+</button>
                 </article>
               </div>
 
@@ -216,23 +284,27 @@
                   <p class="text-[10px] uppercase tracking-wider text-white/50">Seu pedido</p>
                   <p id="cartCount" class="text-sm font-semibold">0 itens</p>
                 </div>
-                <button class="rounded-full bg-brand-500 px-4 py-2 text-[11px] font-semibold" type="button">Pedir no WhatsApp</button>
+                <button class="rounded-full bg-brand-500 px-4 py-2 text-[11px] font-semibold" type="button">Pedir no
+                  WhatsApp</button>
               </div>
             </div>
           </div>
 
-          <div class="absolute -left-6 top-1/3 hidden rounded-2xl border border-ink/5 bg-white px-4 py-3 shadow-soft sm:block">
+          <div
+            class="absolute -left-6 top-1/3 hidden rounded-2xl border border-ink/5 bg-white px-4 py-3 shadow-soft sm:block">
             <p class="text-[11px] font-semibold text-ink">+32% de pedidos</p>
             <p class="text-[10px] text-ink/50">em estabelecimentos que usam Saborê</p>
           </div>
-          <div class="absolute -bottom-4 -right-4 grid h-24 w-24 place-items-center rounded-full bg-sage text-center text-[10px] font-bold leading-tight text-white shadow-soft sm:h-28 sm:w-28">
+          <div
+            class="absolute -bottom-4 -right-4 grid h-24 w-24 place-items-center rounded-full bg-sage text-center text-[10px] font-bold leading-tight text-white shadow-soft sm:h-28 sm:w-28">
             4.9/5<br><span class="font-normal opacity-80">de satisfação</span>
           </div>
         </div>
       </div>
 
       <!-- Selos -->
-      <div class="relative mx-auto mt-20 flex max-w-4xl flex-wrap items-center justify-center gap-x-10 gap-y-3 px-5 text-xs font-semibold uppercase tracking-widest text-ink/35">
+      <div
+        class="relative mx-auto mt-20 flex max-w-4xl flex-wrap items-center justify-center gap-x-10 gap-y-3 px-5 text-xs font-semibold uppercase tracking-widest text-ink/35">
         <span>Usado por +8.000 restaurantes</span>
         <span class="hidden h-1 w-1 rounded-full bg-brand-300 sm:block" aria-hidden="true"></span>
         <span>Compatível com WhatsApp</span>
@@ -243,9 +315,14 @@
 
     <!-- Marquee -->
     <div class="overflow-hidden border-y border-ink/5 bg-white py-4" aria-hidden="true">
-      <div class="marquee flex w-max gap-10 whitespace-nowrap text-sm font-semibold uppercase tracking-[0.2em] text-ink/30">
-        <span>Cardápio QR Code</span><span>•</span><span>Pedidos online</span><span>•</span><span>Menu digital</span><span>•</span><span>Gestão de restaurante</span><span>•</span><span>Delivery próprio</span><span>•</span>
-        <span>Cardápio QR Code</span><span>•</span><span>Pedidos online</span><span>•</span><span>Menu digital</span><span>•</span><span>Gestão de restaurante</span><span>•</span><span>Delivery próprio</span><span>•</span>
+      <div
+        class="marquee flex w-max gap-10 whitespace-nowrap text-sm font-semibold uppercase tracking-[0.2em] text-ink/30">
+        <span>Cardápio QR Code</span><span>•</span><span>Pedidos online</span><span>•</span><span>Menu
+          digital</span><span>•</span><span>Gestão de restaurante</span><span>•</span><span>Delivery
+          próprio</span><span>•</span>
+        <span>Cardápio QR Code</span><span>•</span><span>Pedidos online</span><span>•</span><span>Menu
+          digital</span><span>•</span><span>Gestão de restaurante</span><span>•</span><span>Delivery
+          próprio</span><span>•</span>
       </div>
     </div>
 
@@ -253,57 +330,100 @@
     <section id="recursos" class="mx-auto max-w-7xl px-5 py-20 lg:px-8 lg:py-28">
       <div class="reveal mx-auto max-w-2xl text-center">
         <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand-500">Por que Saborê</p>
-        <h2 class="mt-4 font-display text-4xl font-bold leading-tight text-ink sm:text-5xl">Tudo o que seu cardápio precisa para <span class="text-brand-500">vender mais</span>.</h2>
-        <p class="mt-5 text-ink/60">Recursos pensados para a rotina acelerada de um restaurante — simples para você, delicioso para o cliente.</p>
+        <h2 class="mt-4 font-display text-4xl font-bold leading-tight text-ink sm:text-5xl">Tudo o que seu cardápio
+          precisa para <span class="text-brand-500">vender mais</span>.</h2>
+        <p class="mt-5 text-ink/60">Recursos pensados para a rotina acelerada de um restaurante — simples para você,
+          delicioso para o cliente.</p>
       </div>
 
       <div class="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
-        <article class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
-          <div class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-50 text-brand-500 transition group-hover:bg-brand-500 group-hover:text-white">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        <article
+          class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
+          <div
+            class="grid h-12 w-12 place-items-center rounded-2xl bg-brand-50 text-brand-500 transition group-hover:bg-brand-500 group-hover:text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="3" width="7" height="7" rx="1" />
+              <rect x="14" y="3" width="7" height="7" rx="1" />
+              <rect x="3" y="14" width="7" height="7" rx="1" />
+              <rect x="14" y="14" width="7" height="7" rx="1" />
+            </svg>
           </div>
           <h3 class="mt-5 font-display text-xl font-bold">QR Code ilimitado</h3>
-          <p class="mt-2 text-sm leading-relaxed text-ink/60">Imprima em mesa, adesivo ou card. Seu cliente escaneia e pede em segundos, sem baixar nada.</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/60">Imprima em mesa, adesivo ou card. Seu cliente escaneia e
+            pede em segundos, sem baixar nada.</p>
         </article>
 
-        <article class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
-          <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sage/10 text-sage transition group-hover:bg-sage group-hover:text-white">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        <article
+          class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
+          <div
+            class="grid h-12 w-12 place-items-center rounded-2xl bg-sage/10 text-sage transition group-hover:bg-sage group-hover:text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+            </svg>
           </div>
           <h3 class="mt-5 font-display text-xl font-bold">Pedido direto no WhatsApp</h3>
-          <p class="mt-2 text-sm leading-relaxed text-ink/60">Cada pedido chega formatado no seu WhatsApp. Sem taxas de marketplace, sem disputar com a concorrência.</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/60">Cada pedido chega formatado no seu WhatsApp. Sem taxas de
+            marketplace, sem disputar com a concorrência.</p>
         </article>
 
-        <article class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
-          <div class="grid h-12 w-12 place-items-center rounded-2xl bg-amber-100 text-amber-700 transition group-hover:bg-amber-600 group-hover:text-white">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/></svg>
+        <article
+          class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
+          <div
+            class="grid h-12 w-12 place-items-center rounded-2xl bg-amber-100 text-amber-700 transition group-hover:bg-amber-600 group-hover:text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z" />
+            </svg>
           </div>
           <h3 class="mt-5 font-display text-xl font-bold">Edição em tempo real</h3>
-          <p class="mt-2 text-sm leading-relaxed text-ink/60">Esgotou um prato? Mude o preço? Atualize em segundos e o cardápio do cliente muda na hora.</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/60">Esgotou um prato? Mude o preço? Atualize em segundos e o
+            cardápio do cliente muda na hora.</p>
         </article>
 
-        <article class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
-          <div class="grid h-12 w-12 place-items-center rounded-2xl bg-violet-100 text-violet-700 transition group-hover:bg-violet-600 group-hover:text-white">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        <article
+          class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
+          <div
+            class="grid h-12 w-12 place-items-center rounded-2xl bg-violet-100 text-violet-700 transition group-hover:bg-violet-600 group-hover:text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.35-4.35" />
+            </svg>
           </div>
           <h3 class="mt-5 font-display text-xl font-bold">Encontrável no Google</h3>
-          <p class="mt-2 text-sm leading-relaxed text-ink/60">Seu cardápio tem URL própria, títulos e dados estruturados: aparece nas buscas por “restaurante perto de mim”.</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/60">Seu cardápio tem URL própria, títulos e dados
+            estruturados: aparece nas buscas por “restaurante perto de mim”.</p>
         </article>
 
-        <article class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
-          <div class="grid h-12 w-12 place-items-center rounded-2xl bg-sky-100 text-sky-700 transition group-hover:bg-sky-600 group-hover:text-white">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+        <article
+          class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
+          <div
+            class="grid h-12 w-12 place-items-center rounded-2xl bg-sky-100 text-sky-700 transition group-hover:bg-sky-600 group-hover:text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="5" y="2" width="14" height="20" rx="2" />
+              <path d="M12 18h.01" />
+            </svg>
           </div>
           <h3 class="mt-5 font-display text-xl font-bold">100% responsivo</h3>
-          <p class="mt-2 text-sm leading-relaxed text-ink/60">Do celular do cliente ao desktop do gestor: interface impecável em qualquer tela.</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/60">Do celular do cliente ao desktop do gestor: interface
+            impecável em qualquer tela.</p>
         </article>
 
-        <article class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
-          <div class="grid h-12 w-12 place-items-center rounded-2xl bg-rose-100 text-rose-700 transition group-hover:bg-rose-600 group-hover:text-white">
-            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3"/></svg>
+        <article
+          class="reveal group rounded-3xl border border-ink/5 bg-white p-7 shadow-soft transition hover:-translate-y-1">
+          <div
+            class="grid h-12 w-12 place-items-center rounded-2xl bg-rose-100 text-rose-700 transition group-hover:bg-rose-600 group-hover:text-white">
+            <svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="1.8"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M3 3v18h18M18 17V9M13 17V5M8 17v-3" />
+            </svg>
           </div>
           <h3 class="mt-5 font-display text-xl font-bold">Relatórios simples</h3>
-          <p class="mt-2 text-sm leading-relaxed text-ink/60">Veja quais pratos mais saem, horários de pico e faturamento em um painel que qualquer equipe entende.</p>
+          <p class="mt-2 text-sm leading-relaxed text-ink/60">Veja quais pratos mais saem, horários de pico e
+            faturamento em um painel que qualquer equipe entende.</p>
         </article>
       </div>
     </section>
@@ -313,26 +433,36 @@
       <div class="mx-auto max-w-7xl px-5 lg:px-8">
         <div class="reveal mx-auto max-w-2xl text-center">
           <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand-300">Como funciona</p>
-          <h2 class="mt-4 font-display text-4xl font-bold sm:text-5xl">Do zero ao primeiro pedido em <span class="text-brand-300">5 minutos</span>.</h2>
+          <h2 class="mt-4 font-display text-4xl font-bold sm:text-5xl">Do zero ao primeiro pedido em <span
+              class="text-brand-300">5 minutos</span>.</h2>
         </div>
 
         <div class="relative mt-16 grid gap-8 md:grid-cols-3">
           <div class="absolute left-[16%] right-[16%] top-8 hidden h-px bg-white/15 md:block" aria-hidden="true"></div>
 
           <div class="reveal relative text-center">
-            <div class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-white/10 font-display text-2xl font-bold text-brand-300 ring-8 ring-ink">1</div>
+            <div
+              class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-white/10 font-display text-2xl font-bold text-brand-300 ring-8 ring-ink">
+              1</div>
             <h3 class="mt-6 font-display text-xl font-bold">Cadastre seu restaurante</h3>
-            <p class="mt-2 text-sm leading-relaxed text-white/55">Nome, logo, cores e horário. Sua identidade já aparece no cardápio.</p>
+            <p class="mt-2 text-sm leading-relaxed text-white/55">Nome, logo, cores e horário. Sua identidade já aparece
+              no cardápio.</p>
           </div>
           <div class="reveal relative text-center">
-            <div class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-white/10 font-display text-2xl font-bold text-brand-300 ring-8 ring-ink">2</div>
+            <div
+              class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-white/10 font-display text-2xl font-bold text-brand-300 ring-8 ring-ink">
+              2</div>
             <h3 class="mt-6 font-display text-xl font-bold">Monte seu menu</h3>
-            <p class="mt-2 text-sm leading-relaxed text-white/55">Adicione categorias, pratos, fotos e preços com poucos cliques.</p>
+            <p class="mt-2 text-sm leading-relaxed text-white/55">Adicione categorias, pratos, fotos e preços com poucos
+              cliques.</p>
           </div>
           <div class="reveal relative text-center">
-            <div class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-white/10 font-display text-2xl font-bold text-brand-300 ring-8 ring-ink">3</div>
+            <div
+              class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-white/10 font-display text-2xl font-bold text-brand-300 ring-8 ring-ink">
+              3</div>
             <h3 class="mt-6 font-display text-xl font-bold">Compartilhe e venda</h3>
-            <p class="mt-2 text-sm leading-relaxed text-white/55">Gere o QR Code, cole o link na bio e comece a receber pedidos hoje.</p>
+            <p class="mt-2 text-sm leading-relaxed text-white/55">Gere o QR Code, cole o link na bio e comece a receber
+              pedidos hoje.</p>
           </div>
         </div>
       </div>
@@ -343,38 +473,59 @@
       <div class="reveal flex flex-col justify-between gap-4 sm:flex-row sm:items-end">
         <div>
           <p class="text-xs font-bold uppercase tracking-[0.25em] text-brand-500">Depoimentos</p>
-          <h2 class="mt-4 font-display text-4xl font-bold sm:text-5xl">Quem usa, <span class="text-brand-500">recomenda</span>.</h2>
+          <h2 class="mt-4 font-display text-4xl font-bold sm:text-5xl">Quem usa, <span
+              class="text-brand-500">recomenda</span>.</h2>
         </div>
         <div class="flex items-center gap-1 text-amber-500" aria-label="Avaliação média 4,9 de 5">
           <span class="font-display text-3xl font-bold text-ink">4.9</span>
-          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z"/></svg>
+          <svg viewBox="0 0 24 24" class="h-5 w-5" fill="currentColor" aria-hidden="true">
+            <path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.9L12 17.8 5.8 21l1.2-6.9-5-4.9 6.9-1z" />
+          </svg>
           <span class="ml-2 text-sm text-ink/50">+1.200 avaliações</span>
         </div>
       </div>
 
       <div class="mt-12 grid gap-5 lg:grid-cols-3">
         <blockquote class="reveal rounded-3xl border border-ink/5 bg-white p-7 shadow-soft">
-          <div class="flex gap-1 text-amber-500" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="mt-4 text-ink/75 leading-relaxed">“Antes eu perdia pedido no telefone. Agora o cardápio faz o trabalho por mim e meu WhatsApp não para.”</p>
+          <div class="flex gap-1 text-amber-500" aria-hidden="true">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="mt-4 text-ink/75 leading-relaxed">“Antes eu perdia pedido no telefone. Agora o cardápio faz o
+            trabalho por mim e meu WhatsApp não para.”</p>
           <footer class="mt-6 flex items-center gap-3">
-            <img src="https://i.pravatar.cc/80?img=47" alt="Foto de Mariana Costa" class="h-10 w-10 rounded-full object-cover" loading="lazy">
-            <div><p class="text-sm font-semibold">Mariana Costa</p><p class="text-xs text-ink/50">Casa da Vovó · SP</p></div>
+            <img src="https://i.pravatar.cc/80?img=47" alt="Foto de Mariana Costa"
+              class="h-10 w-10 rounded-full object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold">Mariana Costa</p>
+              <p class="text-xs text-ink/50">Casa da Vovó · SP</p>
+            </div>
           </footer>
         </blockquote>
         <blockquote class="reveal rounded-3xl border border-ink/5 bg-white p-7 shadow-soft">
-          <div class="flex gap-1 text-amber-500" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="mt-4 text-ink/75 leading-relaxed">“Montei o cardápio em uma tarde. A atualização em tempo real salvou quando esgotei a sobremesa do dia.”</p>
+          <div class="flex gap-1 text-amber-500" aria-hidden="true">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="mt-4 text-ink/75 leading-relaxed">“Montei o cardápio em uma tarde. A atualização em tempo real
+            salvou quando esgotei a sobremesa do dia.”</p>
           <footer class="mt-6 flex items-center gap-3">
-            <img src="https://i.pravatar.cc/80?img=12" alt="Foto de Rafael Lima" class="h-10 w-10 rounded-full object-cover" loading="lazy">
-            <div><p class="text-sm font-semibold">Rafael Lima</p><p class="text-xs text-ink/50">Bistrô do Rafael · RJ</p></div>
+            <img src="https://i.pravatar.cc/80?img=12" alt="Foto de Rafael Lima"
+              class="h-10 w-10 rounded-full object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold">Rafael Lima</p>
+              <p class="text-xs text-ink/50">Bistrô do Rafael · RJ</p>
+            </div>
           </footer>
         </blockquote>
         <blockquote class="reveal rounded-3xl border border-ink/5 bg-white p-7 shadow-soft">
-          <div class="flex gap-1 text-amber-500" aria-hidden="true"><span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
-          <p class="mt-4 text-ink/75 leading-relaxed">“Meu cardápio aparece no Google e os clientes chegam falando do prato que viram online. Incrível.”</p>
+          <div class="flex gap-1 text-amber-500" aria-hidden="true">
+            <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span></div>
+          <p class="mt-4 text-ink/75 leading-relaxed">“Meu cardápio aparece no Google e os clientes chegam falando do
+            prato que viram online. Incrível.”</p>
           <footer class="mt-6 flex items-center gap-3">
-            <img src="https://i.pravatar.cc/80?img=32" alt="Foto de Juliana Alves" class="h-10 w-10 rounded-full object-cover" loading="lazy">
-            <div><p class="text-sm font-semibold">Juliana Alves</p><p class="text-xs text-ink/50">Verde & Grão · BH</p></div>
+            <img src="https://i.pravatar.cc/80?img=32" alt="Foto de Juliana Alves"
+              class="h-10 w-10 rounded-full object-cover" loading="lazy">
+            <div>
+              <p class="text-sm font-semibold">Juliana Alves</p>
+              <p class="text-xs text-ink/50">Verde & Grão · BH</p>
+            </div>
           </footer>
         </blockquote>
       </div>
@@ -393,27 +544,35 @@
           <article class="reveal rounded-3xl border border-ink/10 bg-white p-8">
             <h3 class="font-display text-xl font-bold">Grátis</h3>
             <p class="mt-2 text-sm text-ink/55">Para experimentar</p>
-            <p class="mt-5 font-display text-4xl font-bold">R$ 0<span class="text-base font-normal text-ink/40">/mês</span></p>
+            <p class="mt-5 font-display text-4xl font-bold">R$ 0<span
+                class="text-base font-normal text-ink/40">/mês</span></p>
             <ul class="mt-6 space-y-3 text-sm text-ink/70">
               <li class="flex gap-2"><span class="text-sage" aria-hidden="true">✓</span>Até 20 itens</li>
               <li class="flex gap-2"><span class="text-sage" aria-hidden="true">✓</span>1 QR Code</li>
               <li class="flex gap-2"><span class="text-sage" aria-hidden="true">✓</span>Pedidos via WhatsApp</li>
             </ul>
-            <a href="#cta" class="mt-8 block rounded-full border border-ink/15 py-3 text-center text-sm font-semibold transition hover:border-brand-500 hover:text-brand-500">Começar agora</a>
+            <a href="#cta"
+              class="mt-8 block rounded-full border border-ink/15 py-3 text-center text-sm font-semibold transition hover:border-brand-500 hover:text-brand-500">Começar
+              agora</a>
           </article>
 
           <article class="reveal relative rounded-3xl bg-ink p-8 text-white shadow-card lg:-translate-y-3">
-            <span class="absolute right-6 top-6 rounded-full bg-brand-500 px-3 py-1 text-[10px] font-bold uppercase tracking-widest">Mais escolhido</span>
+            <span
+              class="absolute right-6 top-6 rounded-full bg-brand-500 px-3 py-1 text-[10px] font-bold uppercase tracking-widest">Mais
+              escolhido</span>
             <h3 class="font-display text-xl font-bold">Pro</h3>
             <p class="mt-2 text-sm text-white/50">Para restaurantes que vendem todo dia</p>
-            <p class="mt-5 font-display text-4xl font-bold">R$ 29<span class="text-base font-normal text-white/40">/mês</span></p>
+            <p class="mt-5 font-display text-4xl font-bold">R$ 29<span
+                class="text-base font-normal text-white/40">/mês</span></p>
             <ul class="mt-6 space-y-3 text-sm text-white/75">
               <li class="flex gap-2"><span class="text-brand-300" aria-hidden="true">✓</span>Itens ilimitados</li>
               <li class="flex gap-2"><span class="text-brand-300" aria-hidden="true">✓</span>QR Codes ilimitados</li>
               <li class="flex gap-2"><span class="text-brand-300" aria-hidden="true">✓</span>Relatórios e insights</li>
               <li class="flex gap-2"><span class="text-brand-300" aria-hidden="true">✓</span>URL personalizada</li>
             </ul>
-            <a href="#cta" class="mt-8 block rounded-full bg-brand-500 py-3 text-center text-sm font-semibold transition hover:bg-brand-600">Quero o Pro</a>
+            <a href="#cta"
+              class="mt-8 block rounded-full bg-brand-500 py-3 text-center text-sm font-semibold transition hover:bg-brand-600">Quero
+              o Pro</a>
           </article>
 
           <article class="reveal rounded-3xl border border-ink/10 bg-white p-8">
@@ -425,7 +584,9 @@
               <li class="flex gap-2"><span class="text-sage" aria-hidden="true">✓</span>Várias unidades</li>
               <li class="flex gap-2"><span class="text-sage" aria-hidden="true">✓</span>Suporte prioritário</li>
             </ul>
-            <a href="#cta" class="mt-8 block rounded-full border border-ink/15 py-3 text-center text-sm font-semibold transition hover:border-brand-500 hover:text-brand-500">Falar com vendas</a>
+            <a href="#cta"
+              class="mt-8 block rounded-full border border-ink/15 py-3 text-center text-sm font-semibold transition hover:border-brand-500 hover:text-brand-500">Falar
+              com vendas</a>
           </article>
         </div>
       </div>
@@ -439,37 +600,53 @@
       </div>
       <div class="mt-10 space-y-3">
         <details class="faq group rounded-2xl border border-ink/10 bg-white p-5">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Preciso saber programar? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span></summary>
-          <p class="mt-3 text-sm leading-relaxed text-ink/60">Não. O Saborê é feito para donos de restaurante, não para desenvolvedores. Você cadastra pratos como preenche um formulário.</p>
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Preciso saber
+            programar? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-ink/60">Não. O Saborê é feito para donos de restaurante, não para
+            desenvolvedores. Você cadastra pratos como preenche um formulário.</p>
         </details>
         <details class="faq group rounded-2xl border border-ink/10 bg-white p-5">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Cobra taxa por pedido? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span></summary>
-          <p class="mt-3 text-sm leading-relaxed text-ink/60">Não. Os pedidos vão direto para o seu WhatsApp. Você paga apenas a assinatura do plano, sem comissão por venda.</p>
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Cobra taxa por
+            pedido? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+          <p class="mt-3 text-sm leading-relaxed text-ink/60">Não. Os pedidos vão direto para o seu WhatsApp. Você paga
+            apenas a assinatura do plano, sem comissão por venda.</p>
         </details>
         <details class="faq group rounded-2xl border border-ink/10 bg-white p-5">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Posso usar meu próprio domínio? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span></summary>
-          <p class="mt-3 text-sm leading-relaxed text-ink/60">Sim. Nos planos Pro e Rede você pode conectar um domínio próprio, como cardapio.seurestaurante.com.br.</p>
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">Posso usar meu
+            próprio domínio? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span>
+          </summary>
+          <p class="mt-3 text-sm leading-relaxed text-ink/60">Sim. Nos planos Pro e Rede você pode conectar um domínio
+            próprio, como cardapio.seurestaurante.com.br.</p>
         </details>
         <details class="faq group rounded-2xl border border-ink/10 bg-white p-5">
-          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">E se eu quiser cancelar? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span></summary>
-          <p class="mt-3 text-sm leading-relaxed text-ink/60">Cancele quando quiser, em um clique. Seus dados continuam disponíveis para exportação por 30 dias.</p>
+          <summary class="flex cursor-pointer list-none items-center justify-between font-semibold">E se eu quiser
+            cancelar? <span class="text-brand-500 transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+          <p class="mt-3 text-sm leading-relaxed text-ink/60">Cancele quando quiser, em um clique. Seus dados continuam
+            disponíveis para exportação por 30 dias.</p>
         </details>
       </div>
     </section>
 
     <!-- CTA final -->
     <section id="cta" class="grain relative overflow-hidden px-5 pb-20">
-      <div class="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] bg-brand-500 px-6 py-16 text-center text-white shadow-card sm:px-12 lg:py-20">
+      <div
+        class="relative mx-auto max-w-6xl overflow-hidden rounded-[2.5rem] bg-brand-500 px-6 py-16 text-center text-white shadow-card sm:px-12 lg:py-20">
         <div class="pointer-events-none absolute -left-20 -top-20 h-72 w-72 rounded-full bg-white/10 blur-2xl"></div>
         <div class="pointer-events-none absolute -bottom-24 -right-16 h-80 w-80 rounded-full bg-ink/10 blur-2xl"></div>
         <div class="relative">
           <p class="text-xs font-bold uppercase tracking-[0.25em] text-white/70">Comece hoje</p>
-          <h2 class="mx-auto mt-4 max-w-2xl font-display text-4xl font-bold leading-tight sm:text-5xl">Seu próximo pedido pode vir de um QR Code.</h2>
-          <p class="mx-auto mt-5 max-w-xl text-white/80">Crie seu cardápio grátis, em minutos, e veja a diferença na mesma semana.</p>
+          <h2 class="mx-auto mt-4 max-w-2xl font-display text-4xl font-bold leading-tight sm:text-5xl">Seu próximo
+            pedido pode vir de um QR Code.</h2>
+          <p class="mx-auto mt-5 max-w-xl text-white/80">Crie seu cardápio grátis, em minutos, e veja a diferença na
+            mesma semana.</p>
           <form id="ctaForm" class="mx-auto mt-8 flex max-w-lg flex-col gap-3 sm:flex-row">
             <label for="email" class="sr-only">Seu e-mail</label>
-            <input id="email" name="email" type="email" required placeholder="seu@email.com" autocomplete="email" class="w-full rounded-full border-0 bg-white px-6 py-4 text-sm text-ink placeholder:text-ink/40 focus:outline-none focus:ring-4 focus:ring-white/30">
-            <button type="submit" class="shrink-0 rounded-full bg-ink px-7 py-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:bg-white hover:text-brand-600">Criar grátis</button>
+            <input id="email" name="email" type="email" required placeholder="seu@email.com" autocomplete="email"
+              class="w-full rounded-full border-0 bg-white px-6 py-4 text-sm text-ink placeholder:text-ink/40 focus:outline-none focus:ring-4 focus:ring-white/30">
+            <button type="submit"
+              class="shrink-0 rounded-full bg-ink px-7 py-4 text-sm font-semibold transition hover:-translate-y-0.5 hover:bg-white hover:text-brand-600">Criar
+              grátis</button>
           </form>
           <p id="formMsg" class="mt-3 hidden text-sm font-medium text-white" role="status" aria-live="polite"></p>
           <p class="mt-4 text-xs text-white/60">Sem cartão de crédito · Cancele quando quiser</p>
@@ -485,11 +662,15 @@
         <div>
           <div class="flex items-center gap-2.5">
             <span class="grid h-9 w-9 place-items-center rounded-xl bg-brand-500 text-white" aria-hidden="true">
-              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 2-3 5-3 9h4c0-4-1-7-3-9M18 12v9"/></svg>
+              <svg viewBox="0 0 24 24" class="h-5 w-5" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 3v6a3 3 0 0 0 6 0V3M7 3v18M17 3c-2 2-3 5-3 9h4c0-4-1-7-3-9M18 12v9" />
+              </svg>
             </span>
             <span class="font-display text-xl font-bold">saborê<span class="text-brand-500">.</span></span>
           </div>
-          <p class="mt-4 max-w-xs text-sm text-ink/55">Cardápio digital para restaurantes que querem vender mais e simplificar a rotina.</p>
+          <p class="mt-4 max-w-xs text-sm text-ink/55">Cardápio digital para restaurantes que querem vender mais e
+            simplificar a rotina.</p>
         </div>
         <div>
           <p class="text-sm font-semibold">Produto</p>
@@ -516,14 +697,34 @@
           </ul>
         </div>
       </div>
-      <div class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-ink/10 pt-6 text-xs text-ink/45 sm:flex-row">
+      <div
+        class="mt-10 flex flex-col items-center justify-between gap-3 border-t border-ink/10 pt-6 text-xs text-ink/45 sm:flex-row">
         <p>© 2026 Saborê. Todos os direitos reservados.</p>
         <p>Feito com carinho para quem ama comida boa.</p>
       </div>
     </div>
   </footer>
 
+  <!-- Crédito (abaixo do footer) -->
+  <div class="border-t border-ink/10 bg-[#F5F1EC] py-6">
+    <div class="mx-auto flex max-w-7xl justify-center px-5 lg:px-8">
+      <a class="footer-credit" href="https://www.instagram.com/americodevsolutions/" target="_blank" rel="noopener noreferrer">
+        <span class="footer-credit__logo">
+          <img src="./assets/img/ADS Symbol 2.png" alt="" width="113" height="102" loading="lazy" decoding="async">
+        </span>
+        <span class="footer-credit__text">
+          <span class="footer-credit__label">Desenvolvido por</span>
+          <strong class="footer-credit__name">Américo Development Solutions</strong>
+          <span class="footer-credit__handle">@americodevsolutions</span>
+          <span class="sr-only"> (abre em nova aba)</span>
+        </span>
+      </a>
+    </div>
+  </div>
+
   <!-- JavaScript do projeto -->
   <script src="./js/main.js" defer></script>
 </body>
+
 </html>
+

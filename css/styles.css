@@ -76,3 +76,66 @@ body {
     transition: none;
   }
 }
+
+/* ==============================================
+   Crédito do rodapé (Américo Development Solutions)
+   ============================================== */
+.footer-credit {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: inherit;
+  padding: 14px 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(31, 36, 31, 0.10);
+  background: #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+.footer-credit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 30px -12px rgba(31, 36, 31, 0.20);
+  border-color: rgba(228, 87, 46, 0.35);
+}
+.footer-credit:focus-visible {
+  outline: 3px solid #FFC6AD;
+  outline-offset: 3px;
+}
+.footer-credit__logo {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+}
+.footer-credit__logo img {
+  display: block;
+  width: 56px;
+  height: auto;
+  max-height: 56px;
+  object-fit: contain;
+}
+.footer-credit__text {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  line-height: 1.25;
+}
+.footer-credit__label {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #6f6a65;
+  margin-bottom: 3px;
+}
+.footer-credit__name {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1F241F;
+}
+.footer-credit__handle {
+  font-size: 12px;
+  color: #C8421C;
+  margin-top: 2px;
+}
